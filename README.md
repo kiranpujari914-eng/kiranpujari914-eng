@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Engineering Student
+I am an aspiring Data Analyst with a strong foundation in data analytics, statistical analysis, and business intelligence. I am passionate about transforming raw data into meaningful insights that support strategic decision-making.I have hands-on experience in data cleaning, SQL-based querying, exploratory data analysis, KPI development, and dashboard creation using Python, Excel, and Power BI. I continuously enhance my analytical and technical skills through practical projects and real-world problem solving.My goal is to leverage data-driven insights to improve business performance and deliver measurable impact.
 
 
 ## 🌐 Socials:
