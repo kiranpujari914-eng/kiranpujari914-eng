@@ -1,7 +1,5 @@
 # 💫 About Me:
-I am an aspiring Data Analyst with a strong foundation in data analytics, statistical analysis, and business intelligence. I am passionate about transforming raw data into meaningful insights that support strategic decision-making.I have hands-on experience in data cleaning, SQL-based querying, exploratory data analysis, KPI development, and dashboard creation using Python, Excel, and Power BI. I continuously enhance my analytical and technical skills through practical projects and real-world problem solving.My goal is to leverage data-driven insights to improve business performance and deliver measurable impact.
-
-
+I’m a Software Development enthusiast with a strong interest in backend development and problem solving. Currently building my skills in Java, Spring Boot, MySQL, and Data Structures & Algorithms. I enjoy learning new technologies and turning ideas into practical software solutions.
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_kiranpujari_79) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Kiran Pujari) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kiranpujari914@gmail.com) 
 
