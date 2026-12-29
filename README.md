@@ -10,4 +10,4 @@ Engineering Student | 💻 Aspiring Software Developer<br><br>I'm an enthusiasti
 # 📊 GitHub Stats:
 ## 📊 My GitHub Analytics
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=https://github.com/kiranpujari914-eng&theme=default&background=ffffff&ring=2563eb&fire=orange&currStreakLabel=2563eb)
+(https://streak-stats.demolab.com/?user=https://github.com/kiranpujari914-eng&theme=default&background=ffffff&ring=2563eb&fire=orange&currStreakLabel=2563eb)
